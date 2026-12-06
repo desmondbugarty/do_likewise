@@ -1,0 +1,208 @@
+
+
+/* .endless ul li {
+    cursor: pointer;
+    transition: color 0.2s ease;
+
+}
+.endless ul li:hover,
+.endless a:hover {
+    color: #f68b1e;
+} */
+.rich ul li:hover img {
+    filter: invert(58%) sepia(87%) saturate(1867%) hue-rotate(348deg) brightness(99%) contrast(95%);
+}
+
+
+.rich{
+    margin-top: -7;
+    margin-bottom: 10px;
+}
+.rich ul{
+    display: flex;
+    justify-content: space-around;
+}
+.rich ul li{
+     display: flex;
+    justify-content: last baseline;
+    padding: px;
+    list-style: none;  
+    gap: 5px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.rich ul li:hover,
+.rich a:hover {
+    color: #f68b1e;
+}
+.rich ul li:hover img {
+    filter: invert(58%) sepia(87%) saturate(1867%) hue-rotate(348deg) brightness(99%) contrast(95%);
+}
+.rich a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#shak{
+   background-color: rgba(0, 0, 0, 0.5);
+}
+
+#mover{
+
+    /* margin-top: 40px; */
+    height: 70vh;
+    background-color: blueviolet;
+    width: 90%;
+    max-width: 1200px;
+    margin-left: 20px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    
+    
+
+
+    /* background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+     */
+}
+
+.extra{
+    
+    width: 90%;
+    max-width: 1200px;
+    margin: 0px auto;
+
+   
+}
+
+.moke{
+     background-color: rgb(8, 8, 8);
+    height: 49vh;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+.smoke{
+     padding-top: 7px;
+     position: relative;
+     left: 10px;
+}
+
+.hand{
+   background-color: white;
+   height: 40vh;
+   width: 185vh;
+   margin-bottom: 10px;
+   display: flex;
+   
+
+}
+.hand1{
+    background-color: rgb(19, 15, 15);
+    height: 40vh;
+    width: 92.5vh;
+    background-size: cover;
+    border-radius: 1rem;
+    margin: 10px;
+    
+    
+}
+
+.hand1 li{
+
+    margin-top: 10px;
+    list-style: none;
+    margin-left: 15px;
+
+}
+.hand2{
+   background-color: rgb(19, 15, 15);
+   height: 40vh;
+   width: 92.5vh;
+   border-radius: 1rem;
+   margin: 10px;
+   margin-bottom: 20px;
+   
+}
+
+.hand2 li{
+
+     margin-top: 10px;
+    list-style: none;
+    margin-left: 15px;
+    
+    
+}
+
+.icons{
+    background-color: white;
+    height: 300px;
+    width: 130px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    position: absolute;
+    z-index: 1;
+    
+    
+    
+
+}
+
+
+
+.icons li{
+    margin-left: 15px;
+    margin-top: 0px;
+     display: flex;
+    justify-content: last baseline;
+    padding: px;
+    list-style: none;  
+    gap: 5px;
+}
+.icon:hover .icons{
+    display: flex;
+
+
+
+}
+
+.zop {
+    margin-right: 30px;
+}
+    
+
+.seeDisplay {
+    background-color: whitesmoke;
+    height: 200px;
+    width: 800px;
+    display: none;
+    padding: 0px 0px 0px 0px;
+    width: 90%;
+    max-width: 1200px;
+    
+    
+   
+    
+    position: fixed;
+    z-index: 1;
+    
+    
+
+}
+.display:hover .seeDisplay{
+    display: flex;
+
+
+
+}

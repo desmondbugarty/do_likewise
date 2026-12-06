@@ -1,0 +1,242 @@
+#login-form{
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+   
+
+    form{
+        background-color: white;
+        width: 50%;
+        height: 50vh;
+         display: flex;
+         flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+
+    }
+
+   
+
+    form button{
+       padding: 12px 20px 12px 20px;
+    }
+
+
+
+    .closed{
+        padding: 20px;
+        margin-left: 400px;
+        margin-top: 10px;
+    }
+
+    .likee{
+        margin-top: 10px;
+    }
+}
+
+.hyper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.mall{
+    margin-top: 20px;
+    margin-left: 460px;
+}
+
+.log{
+    margin-top: 10px;
+    margin-left: 430px;
+    color: rgb(93, 89, 89);
+   
+}
+
+.intel{
+    margin-left: 310px;
+    margin-top: 40px;
+
+}
+.jin{
+    padding: 20px 270px 20px 30px;
+    border-radius: 0.3rem;
+     outline: hidden;
+    border: 2px solid  rgb(180, 178, 176);
+    
+}
+
+.ins{
+     margin-left: 315px;
+    margin-top: 60px;
+}
+.ins button{
+    color: white;
+    border-radius: 0.3rem;
+    border: 2px solid  rgb(242, 240, 239);
+    outline: hidden;
+    padding: 20px 190px 20px 190px;
+    background-color: rgb(249, 154, 13);
+}
+
+.line{
+    margin-left: 500px;
+    margin-top: 60px;
+}
+.line p{
+   color: rgb(93, 89, 89); ;
+}
+
+.book{
+    display: flex;
+    flex-direction: row;
+   margin-left: 500px;
+    margin-top: 5px; 
+    list-style: none;
+}
+
+.book p{
+
+    gap: 10px;
+}
+
+.shift{
+    margin-left: 15px;
+}
+
+.nine{
+    margin-left: 450px;
+    margin-top: 50px;
+}
+
+
+.bin{
+    margin-left: 500px;
+    margin-top: 0px;
+}
+.bin h5{
+   color: rgb(235, 73, 15);
+}
+
+.cons{
+    margin-left: 340px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.toms{
+    margin-left: 500px;
+    margin-bottom: 20px;
+    list-style: none;
+
+}
+
+
+.inut-group {
+    margin-bottom: 16px;
+    margin-top: 30px;
+     display: flex;
+    justify-content: center;
+}
+
+.inut-group label {
+   
+    margin-bottom: 1px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c0b0b;
+    margin-right: -110px;
+    
+}
+
+.inut-group input {
+    margin-top: 20px;
+    width: 50vh;
+    height: 42px;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+    margin-left: 50px;
+}
+
+.inut-group input:focus {
+    border-color: #f68b1e;
+    box-shadow: 0 0 0 3px rgba(246,139,30,0.12);
+
+}
+
+.form-button {
+     display: flex;
+    justify-content: center;;
+    gap: 12px;
+    margin-top: 22px;
+    
+}
+
+.sign-button {
+    padding: 10px 20px 10px 20px;
+   
+    border: none;
+    border-radius: 7px;
+    background: #f68b1e;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sign-button:hover {
+    background: #d96f0b;
+}
+
+.close-buttom {
+   
+    border: none;
+    border-radius: 7px;
+    background: #eeeeee;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+      padding: 10px 20px 10px 20px;
+}
+
+.close-buttom:hover {
+    background: #d5d5d5;
+}
+
+.login-button {
+    background: #f68b1e;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+.login-button:hover {
+    background: #d96f0b;
+}
+
+
+
+
+
