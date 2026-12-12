@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "../../css/AdminPages.css";
+import "../../css/adminPages.css";
 
 const Orders = () => {
 
