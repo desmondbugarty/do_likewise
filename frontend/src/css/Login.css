@@ -1,45 +1,13 @@
-#login-form{
-    background-color: rgba(0, 0, 0, 0.5);
+/* .login-form {
+    max-width: 400px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 24px;
+    box-sizing: border-box;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-   
-
-    form{
-        background-color: white;
-        width: 50%;
-        height: 50vh;
-         display: flex;
-         flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-top: 20px;
-
-    }
-
-   
-
-    form button{
-       padding: 12px 20px 12px 20px;
-    }
-
-
-
-    .closed{
-        padding: 20px;
-        margin-left: 400px;
-        margin-top: 10px;
-    }
-
-    .likee{
-        margin-top: 10px;
-    }
-}
+} */
 
 .hyper{
     display: flex;
@@ -151,7 +119,8 @@
     font-size: 14px;
     font-weight: 600;
     color: #0c0b0b;
-    margin-right: -110px;
+   position: relative;
+   left: 0px;
     
 }
 
@@ -167,7 +136,8 @@
     font-size: 14px;
     background: #fff;
     transition: 0.3s;
-    margin-left: 50px;
+   position: relative;
+   left: 15px;
 }
 
 .inut-group input:focus {
@@ -175,6 +145,170 @@
     box-shadow: 0 0 0 3px rgba(246,139,30,0.12);
 
 }
+
+
+.address {
+    margin-bottom: 16px;
+    margin-top: 20px;
+     display: flex;
+    justify-content: center;
+}
+
+.address label {
+   
+    margin-bottom: 1px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c0b0b;
+   position: relative;
+   left: 55px;
+    
+}
+
+.address input {
+    margin-top: 20px;
+    width: 50vh;
+    height: 42px;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+    position: relative;
+   right: 40px;
+}
+
+.address input:focus {
+    border-color: #f68b1e;
+    box-shadow: 0 0 0 3px rgba(246,139,30,0.12);
+
+}
+
+.password {
+    margin-bottom: 16px;
+    margin-top: 10px;
+     display: flex;
+    justify-content: center;
+}
+
+.password label {
+   
+    margin-bottom: 1px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c0b0b;
+    position: relative;
+    left: 40px;
+   
+    
+}
+
+.password input {
+    margin-top: 20px;
+    width: 50vh;
+    height: 42px;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+   position: relative;
+   right: 25px;
+}
+.password input:focus {
+    border-color: #f68b1e;
+    box-shadow: 0 0 0 3px rgba(246,139,30,0.12);
+
+}
+
+.phone {
+    margin-bottom: 16px;
+    margin-top: 10px;
+     display: flex;
+    justify-content: center;
+}
+
+.phone label {
+   
+    margin-bottom: 1px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c0b0b;
+   position: relative;
+   left: 60px;
+    
+}
+
+.phone input {
+    margin-top: 20px;
+    width: 50vh;
+    height: 42px;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+  
+    position: relative;
+    right: 40px;
+}
+
+.phone input:focus {
+    border-color: #f68b1e;
+    box-shadow: 0 0 0 3px rgba(246,139,30,0.12);
+
+}
+
+.location {
+    margin-bottom: 16px;
+    margin-top: 10px;
+     display: flex;
+    justify-content: center;
+}
+
+.location label {
+   
+    margin-bottom: 1px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c0b0b;
+   position: relative;
+   left: 40px;
+    
+}
+
+.location input {
+    margin-top: 20px;
+    width: 50vh;
+    height: 42px;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+  
+    position: relative;
+    right: 20px;
+}
+
+.location input:focus {
+    border-color: #f68b1e;
+    box-shadow: 0 0 0 3px rgba(246,139,30,0.12);
+
+}
+
 
 .form-button {
      display: flex;
@@ -240,3 +374,45 @@
 
 
 
+/* #login-form{
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+   
+
+    form{
+        background-color: white;
+        width: 50%;
+        height: 50vh;
+         display: flex;
+         flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+
+    }
+
+   
+
+    form button{
+       padding: 12px 20px 12px 20px;
+    }
+
+
+
+    .closed{
+        padding: 20px;
+        margin-left: 400px;
+        margin-top: 10px;
+    }
+
+    .likee{
+        margin-top: 10px;
+    }
+} */

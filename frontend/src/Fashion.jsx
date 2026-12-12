@@ -153,7 +153,7 @@ function Fashion() {
                       Accounts
                       <div className="accounts-drop">
 
-                        <Product />
+
                         <Login />
                         <Link to="/Logmax" ><button className='max'>Logmax</button></Link>
                         <Link to="" >Orders</Link>

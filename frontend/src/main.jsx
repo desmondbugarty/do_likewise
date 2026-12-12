@@ -4,7 +4,6 @@ import './index.css';
 import './Style.css';
 import './Script.css';
 import './Surf.css';
-import './Fixes.css';
 import './css/login.css';
 import App from './App.jsx';
 import store from './app/store.jsx';

@@ -7,6 +7,7 @@ import { useDispatch } from 'react-redux';
 import Carts from './Carts';
 import Groceries from './Groceries';
 import Fashion from './Fashion';
+import ClearancePage from './ClearancePage';
 import Circle from './Circle'
 import Cart from './Cart'
 import Also from './Also'
@@ -23,6 +24,7 @@ import Orders from './pages/admin/Orders'
 import Login from './pages/Login'
 import Product from './pages/Product'
 import LogIn from './pages/admin/LogIn'
+
 
 function App() {
   const dispatch = useDispatch();
@@ -47,6 +49,7 @@ function App() {
             <Route path="/cart" element={<Cart />} />
             <Route path="/loom" element={<Loom />} />
             <Route path="/appliance" element={<Appliance />} />
+            <Route path="/clearancePage" element={<ClearancePage />} />
             <Route path="/also" element={<Also />} />          
             <Route path="/logmax" element={<Logmax />} />                      
             <Route path="/product" element={<Product />} />

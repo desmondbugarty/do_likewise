@@ -46,8 +46,9 @@ function Logmax() {
 
     return (
       <>
+
         <div className="hyper">
-          <img src="public/image/jm.png" alt="" width="65" height="65" /> <br />
+          <img src="public/image/jm.png" alt="" width="65" height="65" />
         </div>
 
         <div className="mall">
@@ -71,7 +72,7 @@ function Logmax() {
           </div>
 
 
-          <div className="inut-group">
+          <div className="address">
             <label htmlFor="email">Email Address</label>
             <input
               // id="email"
@@ -83,7 +84,7 @@ function Logmax() {
               } required />
           </div>
 
-          <div className="inut-group">
+          <div className="password">
             <label htmlFor="password">Password</label>
             <input
               // id="password"
@@ -95,7 +96,7 @@ function Logmax() {
             />
           </div>
 
-          <div className="inut-group">
+          <div className="phone">
             <label htmlFor="phoneNumber">Phone Number</label>
             <input
               // id="phone"
@@ -108,7 +109,7 @@ function Logmax() {
               required
             />
           </div>
-          <div className="inut-group">
+          <div className="location">
             <label htmlFor="location">Location</label>
             <input
               // id="location"
@@ -169,7 +170,6 @@ function Logmax() {
 
         </div>
     </form>
-
 
       </>
     )

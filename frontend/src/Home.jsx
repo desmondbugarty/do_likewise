@@ -185,7 +185,7 @@ function Home() {
                   </div>
                 </div></li>
               <li style={{ display: "flex" }} ><span><img style={{ width: "16px", height: "16px", display: "flex" }} src="public/image/phone_opsz24.png" alt="true" /></span><Link style={{ fontSize: "14px" }} to="/loom">Phones & Tablet</Link></li>
-              <li style={{ display: "flex" }} ><span><img style={{ width: "16px", height: "16px", display: "flex" }} src="public/Image/beauty_opsz24.png" alt="true" /></span><Link style={{ fontSize: "14px" }} to="/groceries">Health & Beauty</Link></li>
+              <li style={{ display: "flex" }} ><span><img style={{ width: "16px", height: "16px", display: "flex" }} src="public/Image/beauty_opsz24.png" alt="true" /></span><Link style={{ fontSize: "14px" }} to="/clearancePage">Health & Beauty</Link></li>
               <li style={{ display: "flex" }} ><span><img style={{ width: "16px", height: "16px", display: "flex" }} src="public/image/home_opsz24.png" alt="true" /></span><Link style={{ fontSize: "14px" }} to="/also">Home &amp; Office</Link></li>
               <li style={{ display: "flex" }} ><span><img style={{ width: "16px", height: "16px", display: "flex" }} src="public/Image/devices_opsz24.png" alt="true" /></span><Link style={{ fontSize: "14px" }} to="/appliance">Appliance</Link></li>
               <li style={{ display: "flex" }} ><span><img style={{ width: "16px", height: "16px", display: "flex" }} src="public/image/computig_opsz24.png" alt="true" /></span><Link style={{ fontSize: "14px" }} to="/fashion">Computing</Link></li>
