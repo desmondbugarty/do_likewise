@@ -51,7 +51,7 @@ function Carts() {
                             <div className="icon">
 
                 <span>
-                  <img src="/public/image/menu.png" alt="" style={{ width: "20px" }} />
+                  <img src="/Image/menu.png" alt="" style={{ width: "20px" }} />
                 </span>
 
                 <div className="icons">
@@ -128,12 +128,12 @@ function Carts() {
 
 
               <ul className="slik">
-                <img style={{ width: "100px" }} src="/public/image/jumm.png" alt />
+                <img style={{ width: "100px" }} src="/Image/jumm.png" alt />
               </ul>
 
             <form  className="searchBar">
              <span className='long'>
-              <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/public/image/search11.png' alt=''/></a>
+              <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/Image/search11.png' alt=''/></a>
               <input 
                 placeholder="Search products, brands, and categories"
                 value={description} 
@@ -150,7 +150,7 @@ function Carts() {
 
               <li style={{ display: "flex" }} className='links'>
                 <span className="material-symbols-outlined">
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/person_24dp.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/person_24dp.png" alt />
                 </span>
 
                 <div className="zop">
@@ -165,14 +165,14 @@ function Carts() {
                 </div>
 
                 <span>
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/arrow_opsz24.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/arrow_opsz24.png" alt />
                 </span>
               </li>
 
 
               <li style={{ display: "flex" }} className='links'>
                 <span className="material-symbols-outlined">
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/help_24dp.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/help_24dp.png" alt />
                 </span>
 
                 <div className="zop">
@@ -190,7 +190,7 @@ function Carts() {
                 </div>
 
                 <span>
-                  <img style={{ width: "16px", height: "16px" }} src="/public/image/arrow_opsz24.png" alt />
+                  <img style={{ width: "16px", height: "16px" }} src="/Image/arrow_opsz24.png" alt />
                 </span>
               </li>
 
@@ -233,7 +233,7 @@ function Carts() {
     <section className="fon">
       <div className="com">
         <ul className="mon">
-          <li><img src="/public/image/blend.jpg" alt width="220px" height="300px" /></li>
+          <li><img src="/Image/blend.jpg" alt width="220px" height="300px" /></li>
         </ul>
       </div>
       <div className="com1">
@@ -251,7 +251,7 @@ function Carts() {
               <div className="quart">
                 <div className="fract">
                   <ul className="rack">
-                    <li><img src="/public/image/tag.png" alt width="20px" />Flash Sales</li>
+                    <li><img src="/Image/tag.png" alt width="20px" />Flash Sales</li>
                     <li>Time Left : 00h : 00m : 00s</li>
                   </ul>
                 </div>
@@ -267,13 +267,13 @@ function Carts() {
                 <li>
                   <h6>Need advice or assistance to place an order? Contact us at 030-556 866 515</h6>
                 </li>
-                <li><img src="/public/image/star.png" alt width="20px" /><img src="/public/image/star.png" alt width="20px" /><img src="/public/image/star.png" alt width="20px" /><img src="/public/image/star.png" alt width="20px" /><img src="/public/image/star.png" alt width="20px" />(No ratings available)</li>
+                <li><img src="/Image/star.png" alt width="20px" /><img src="/Image/star.png" alt width="20px" /><img src="/Image/star.png" alt width="20px" /><img src="/Image/star.png" alt width="20px" /><img src="/Image/star.png" alt width="20px" />(No ratings available)</li>
               </ul>
             </div>
             <section className="zap">
               <ul className="zip">
                 <li><span className="material-symbols-outlined">
-                    <img src="/public/image/shopping_cart_24dp.png" alt />
+                    <img src="/Image/shopping_cart_24dp.png" alt />
                   </span></li>
                 <li>
                   <h5><Link to="/cart">Cart</Link></h5>

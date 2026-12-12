@@ -47,7 +47,7 @@ function Cart() {
                             <div className="icon">
 
                 <span>
-                  <img src="/public/image/menu.png" alt="" style={{ width: "20px" }} />
+                  <img src="/Image/menu.png" alt="" style={{ width: "20px" }} />
                 </span>
 
                 <div className="icons">
@@ -125,12 +125,12 @@ function Cart() {
 
 
               <ul className="slik">
-                <img style={{ width: "100px" }} src="/public/image/jumm.png" alt />
+                <img style={{ width: "100px" }} src="/Image/jumm.png" alt />
               </ul>
 
             <form  className="searchBar">
              <span className='long'>
-              <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/public/image/search11.png' alt=''/></a>
+              <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/Image/search11.png' alt=''/></a>
               <input 
                 placeholder="Search products, brands, and categories"
                 value={description} 
@@ -147,14 +147,13 @@ function Cart() {
 
               <li style={{ display: "flex" }} className='links'>
                 <span className="material-symbols-outlined">
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/person_24dp.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/person_24dp.png" alt />
                 </span>
 
                 <div className="zop">
                   <div className="myaccount">
                     Accounts
                     <div className="accounts-drop">
-                      <Product />
                       <Login />
                       <Link to="/Logmax" ><button className='max'>Logmax</button></Link>
                       <Link to="" >Orders</Link>
@@ -163,14 +162,14 @@ function Cart() {
                 </div>
 
                 <span>
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/arrow_opsz24.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/arrow_opsz24.png" alt />
                 </span>
               </li>
 
 
               <li style={{ display: "flex" }} className='links'>
                 <span className="material-symbols-outlined">
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/help_24dp.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/help_24dp.png" alt />
                 </span>
 
                 <div className="zop">
@@ -188,7 +187,7 @@ function Cart() {
                 </div>
 
                 <span>
-                  <img style={{ width: "16px", height: "16px" }} src="/public/image/arrow_opsz24.png" alt />
+                  <img style={{ width: "16px", height: "16px" }} src="/Image/arrow_opsz24.png" alt />
                 </span>
               </li>
 
@@ -227,7 +226,7 @@ function Cart() {
           <section className="edit">
             <div className="olf">
               <div className="under">
-                <img src="/public/image/cart.svg" alt width="80px" /><br />
+                <img src="/Image/cart.svg" alt width="80px" /><br />
               </div>
               <div className="gob">
                 <h4>Your cart is empty!</h4>
@@ -252,10 +251,10 @@ function Cart() {
             </div>
             <div className="name">
               <ul className="named">
-                <li><img src="/public/image/usb1.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/usb2.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/usb3.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/usb4.jpg" alt width="190px" /></li>
+                <li><img src="/Image/usb1.jpg" alt width="190px" /></li>
+                <li><img src="/Image/usb2.jpg" alt width="190px" /></li>
+                <li><img src="/Image/usb3.jpg" alt width="190px" /></li>
+                <li><img src="/Image/usb4.jpg" alt width="190px" /></li>
               </ul>
             </div>
           </section>
@@ -270,17 +269,17 @@ function Cart() {
             </div>
             <div className="nest">
               <ul className="ness">
-                <li><img src="/public/image/top1.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/nas2.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/nas1.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/top3.jpg" alt width="190px" /></li>
+                <li><img src="/Image/top1.jpg" alt width="190px" /></li>
+                <li><img src="/Image/nas2.jpg" alt width="190px" /></li>
+                <li><img src="/Image/nas1.jpg" alt width="190px" /></li>
+                <li><img src="/Image/top3.jpg" alt width="190px" /></li>
               </ul>
             </div>
           </section>
 
           <section className="pon">
             <div className="dove">
-              <h2>JUMIA<img src=" /public/image/jm.png" alt width="20px" /></h2>
+              <h2>JUMIA<img src=" /Image/jm.png" alt width="20px" /></h2>
             </div>
             <div className="bird">
               <div className="fly">
@@ -312,7 +311,7 @@ function Cart() {
             </div>
             <div className="goose">
               <ul className="shell">
-                <li><img src="/public/image/jn.jpg" alt width="60px" /></li>
+                <li><img src="/Image/jn.jpg" alt width="60px" /></li>
                 <li><h5>DOWNLOAD JUMIA FREE <br />
                   APP
                 </h5> <h4>Get access to exclusive offers!</h4></li>

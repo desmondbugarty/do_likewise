@@ -86,7 +86,7 @@ function Search(){
           <form className="search-bar"
           onSubmit={handleSaerch}
           >
-            <spam className="search-icon"><img src="/public/image/search11.png" alt /></spam>
+            <spam className="search-icon"><img src="/Image/search11.png" alt /></spam>
 
             <input
              type="text"
@@ -121,7 +121,7 @@ function Search(){
           )}
         </div>
         <div className="account">
-          <span className="arrow"><img src="/public/image/downarrow.png" alt=""/></span>
+          <span className="arrow"><img src="/Image/downarrow.png" alt=""/></span>
         </div>
       </hearder>
       {searchOpen && (

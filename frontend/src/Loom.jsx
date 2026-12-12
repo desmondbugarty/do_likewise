@@ -51,7 +51,7 @@ function Loom() {
                            <div className="icon">
 
                 <span>
-                  <img src="/public/image/menu.png" alt="" style={{ width: "20px" }} />
+                  <img src="/Image/menu.png" alt="" style={{ width: "20px" }} />
                 </span>
 
                 <div className="icons">
@@ -127,12 +127,12 @@ function Loom() {
 
 
               <ul className="slik">
-                <img style={{ width: "100px" }} src="/public/image/jumm.png" alt />
+                <img style={{ width: "100px" }} src="/Image/jumm.png" alt />
               </ul>
 
             <form  className="searchBar">
              <span className='long'>
-              <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/public/image/search11.png' alt=''/></a>
+              <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/Image/search11.png' alt=''/></a>
               <input 
                 placeholder="Search products, brands, and categories"
                 value={description} 
@@ -149,7 +149,7 @@ function Loom() {
 
               <li style={{ display: "flex" }} className='links'>
                 <span className="material-symbols-outlined">
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/person_24dp.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/person_24dp.png" alt />
                 </span>
 
                 <div className="zop">
@@ -164,14 +164,14 @@ function Loom() {
                 </div>
 
                 <span>
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/arrow_opsz24.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/arrow_opsz24.png" alt />
                 </span>
               </li>
 
 
               <li style={{ display: "flex" }} className='links'>
                 <span className="material-symbols-outlined">
-                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/help_24dp.png" alt />
+                  <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/help_24dp.png" alt />
                 </span>
 
                 <div className="zop">
@@ -189,7 +189,7 @@ function Loom() {
                 </div>
 
                 <span>
-                  <img style={{ width: "16px", height: "16px" }} src="/public/image/arrow_opsz24.png" alt />
+                  <img style={{ width: "16px", height: "16px" }} src="/Image/arrow_opsz24.png" alt />
                 </span>
               </li>
 
@@ -332,7 +332,7 @@ function Loom() {
 
           <section className="pon">
             <div className="dove">
-              <h2>JUMIA<img src=" /public/image/jm.png" alt width="20px" /></h2>
+              <h2>JUMIA<img src=" /Image/jm.png" alt width="20px" /></h2>
             </div>
             <div className="bird">
               <div className="fly">
@@ -364,7 +364,7 @@ function Loom() {
             </div>
             <div className="goose">
               <ul className="shell">
-                <li><img src="/public/image/jn.jpg" alt width="60px" /></li>
+                <li><img src="/Image/jn.jpg" alt width="60px" /></li>
                 <li><h5>DOWNLOAD JUMIA FREE <br />
                   APP
                 </h5> <h4>Get access to exclusive offers!</h4></li>
@@ -450,7 +450,7 @@ function Loom() {
 
           <section className="pon">
             <div className="dove">
-              <h2>JUMIA<img src=" /public/image/jm.png" alt width="20px" /></h2>
+              <h2>JUMIA<img src=" /Image/jm.png" alt width="20px" /></h2>
             </div>
             <div className="bird">
               <div className="fly">
@@ -482,7 +482,7 @@ function Loom() {
             </div>
             <div className="goose">
               <ul className="shell">
-                <li><img src="/public/image/jn.jpg" alt width="60px" /></li>
+                <li><img src="/Image/jn.jpg" alt width="60px" /></li>
                 <li><h5>DOWNLOAD JUMIA FREE <br />
                   APP
                 </h5> <h4>Get access to exclusive offers!</h4></li>

@@ -25,10 +25,12 @@ const AdminLayout = () => {
                     </div>
                 )}
                 <aside className={`admin-sidebar ${sidebarOpen ? "open" : ""}`}>
+
                     <div className="sidebar-header">
                         <div className="store-brand">
-                            <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            <h2>Store Admin</h2>
+                            <span className="brand-icon">🛒</span>
+                            <span>Store Admin</span>
+                            <h2></h2>
                         </div>
                         <button className="sidebar-close"
                          onClick={closeSidebar}>
@@ -37,39 +39,40 @@ const AdminLayout = () => {
                     </div>
                     <nav className="sidebar-nav">
                         <NavLink to="/admin" end className="nav-item" onClick={closeSidebar}>
-                            <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            Dashboard
+                            <span className="nav-icon">📊</span>
+                           <span>Dashboard</span>
                         </NavLink>
 
                         <NavLink to="/admin/products" className="nav-item" onClick={closeSidebar} >
-                            <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            Products
+                            <span>📦</span>
+                            <span>Products</span>
                         </NavLink>
 
                         <NavLink to="/admin/orders" className="nav-item" onClick={closeSidebar} >
-                             <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            Orders
+                             <span>📑</span>
+                           <span>Orders</span>
                         </NavLink>
 
                         <NavLink to="/admin/customers" className="nav-item" onClick={closeSidebar} >
-                            <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            Customers
+                            <span>👩🏾‍🤝‍🧑🏿</span>
+                           <span>Customers</span>
                         </NavLink>
 
                         <NavLink to="/admin/shippingAddress" className="nav-item" onClick={closeSidebar} >
-                             <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            Shipping Address
+                             <span>📍</span>
+                           <span>Shipping Address</span>
                         </NavLink>
 
                         <NavLink to="/admin/shoppingCart" className="nav-item" onClick={closeSidebar} >
-                             <span><img src="/public/image/cart.svg" alt="true" /></span>
-                            Shopping Cart
+                             <span>🛒</span>
+                            <span>Shopping Cart</span>
                         </NavLink>
                     </nav>
 
                     <div className="sidebar-footer">
                         <button onClick={handleLogout} className="logout-btn">
-                            Logout
+                            <span>🚪</span>
+                           <span>Logout</span>
                         </button>
                     </div>
                 </aside>
@@ -90,6 +93,7 @@ const AdminLayout = () => {
 
                         <div className="admin-profile">
                             <div className="notification">
+                                🔔
                                 <span></span>
                             </div>
                             <div className="profile-avatar">A</div>

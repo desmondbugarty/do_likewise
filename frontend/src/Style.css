@@ -61,21 +61,15 @@
 
 }
 
-
-
-
-
-
-
-
 .mine{
     height: 30px;
     background-color: rgb(245, 243, 239);
     display: flex;
     justify-content: space-around;
       list-style: none;
-      align-items: end;
+      align-items: center;
       color: orange;
+      margin-top: -6px;
       
 }
 
@@ -86,8 +80,14 @@
 }
 .wee{
   color: gray;
-  
-    
+   align-items: center;
+}
+
+.wee:hover {
+    color: #f68b1e;
+}
+.wee:hover svg {
+    filter: invert(58%) sepia(87%) saturate(1867%) hue-rotate(348deg) brightness(99%) contrast(95%);
 }
 .navbar{
     background-color: white;

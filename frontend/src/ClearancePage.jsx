@@ -159,7 +159,7 @@ import "./css/ClearancePage.css";
                 <div className="icon">
 
                   <span>
-                    <img src="/public/image/menu.png" alt="" style={{ width: "20px" }} />
+                    <img src="/Image/menu.png" alt="" style={{ width: "20px" }} />
                   </span>
 
                   <div className="icons">
@@ -235,12 +235,12 @@ import "./css/ClearancePage.css";
 
 
                 <ul className="slik">
-                  <img style={{ width: "100px" }} src="/public/image/jumm.png" alt />
+                  <img style={{ width: "100px" }} src="/Image/jumm.png" alt />
                 </ul>
 
                 <form className="searchBar">
                   <span className='long'>
-                    <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/public/image/search11.png' alt='' /></a>
+                    <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/Image/search11.png' alt='' /></a>
                     <input
                       placeholder="Search products, brands, and categories"
                       value={description}
@@ -257,7 +257,7 @@ import "./css/ClearancePage.css";
 
                   <li style={{ display: "flex" }} className='links'>
                     <span className="material-symbols-outlined">
-                      <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/person_24dp.png" alt />
+                      <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/person_24dp.png" alt />
                     </span>
 
                     <div className="zop">
@@ -274,14 +274,14 @@ import "./css/ClearancePage.css";
                     </div>
 
                     <span>
-                      <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/arrow_opsz24.png" alt />
+                      <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/arrow_opsz24.png" alt />
                     </span>
                   </li>
 
 
                   <li style={{ display: "flex" }} className='links'>
                     <span className="material-symbols-outlined">
-                      <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/help_24dp.png" alt />
+                      <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/help_24dp.png" alt />
                     </span>
 
                     <div className="zop">
@@ -299,7 +299,7 @@ import "./css/ClearancePage.css";
                     </div>
 
                     <span>
-                      <img style={{ width: "16px", height: "16px" }} src="/public/image/arrow_opsz24.png" alt />
+                      <img style={{ width: "16px", height: "16px" }} src="/Image/arrow_opsz24.png" alt />
                     </span>
                   </li>
 

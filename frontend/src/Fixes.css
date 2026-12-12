@@ -17,10 +17,82 @@
 .rich{
     margin-top: -7;
     margin-bottom: 10px;
+    position: relative;
+    background-color: #ffffff;
 }
 .rich ul{
     display: flex;
-    justify-content: space-around;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    margin: 0;
+    padding: 0 15px;
+}
+
+.rich ul li.mega-parent {
+    padding: 12px 6px;
+    cursor: pointer;
+}
+
+.rich ul li.mega-parent > a {
+    text-decoration: none;
+    color: #313133;
+    margin-left: 6px;
+    transition: color 0.2s ease;
+}
+
+.rich ul li.mega-parent:hover > a {
+    color: #f68b1e;
+}
+
+.mega-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    border-top: 1px solid #ededed;
+    padding: 20px 30px;
+    z-index: 999;
+    box-sizing: border-box;
+}
+
+.rich ul li.mega-parent:hover .mega-dropdown {
+    display: block;
+}
+
+.mega-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.mega-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.mega-col h4 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #313133;
+    margin: 0 0 10px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #ededed;
+}
+
+.mega-col a {
+    text-decoration: none;
+    color: #535357;
+    font-size: 13px;
+    margin-bottom: 7px;
+    transition: color 0.15s ease;
+}
+
+.mega-col a:hover {
+    color: #f68b1e;
 }
 .rich ul li{
      display: flex;

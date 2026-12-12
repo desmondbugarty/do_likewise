@@ -83,7 +83,7 @@
               </ul>
             </div>
             <div className="box2">
-              <img src="/public/Image/beam1.jpg" alt="true" width="100%" height="100%" />
+              <img src="/Image/beam1.jpg" alt="true" width="100%" height="100%" />
             </div>
           </section> */}
 
@@ -91,7 +91,7 @@
               {/* <div className="icon"> */}
               {/* <li>
                     <span>
-                      <img src="/public/image/menu.png" alt width="50px" />
+                      <img src="/Image/menu.png" alt width="50px" />
                     </span>
                   </li> */}
               {/* <div className="icons">

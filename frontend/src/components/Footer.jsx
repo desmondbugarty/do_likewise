@@ -7,7 +7,7 @@ function Footer () {
         <>
          <section className="pon">
             <div className="dove">
-              <h2>JUMIA<img src=" /public/image/jm.png" alt width="20px" /></h2>
+              <h2>JUMIA<img src=" /Image/jm.png" alt width="20px" /></h2>
             </div>
             <div className="bird">
               <div className="fly">
@@ -39,7 +39,7 @@ function Footer () {
             </div>
             <div className="goose">
               <ul className="shell">
-                <li><img src="/public/image/jn.jpg" alt width="60px" /></li>
+                <li><img src="/Image/jn.jpg" alt width="60px" /></li>
                 <li><h5>DOWNLOAD JUMIA FREE <br />
                   APP
                 </h5> <h4>Get access to exclusive offers!</h4></li>

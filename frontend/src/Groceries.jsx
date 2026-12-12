@@ -49,7 +49,7 @@ function Groceries() {
               <div className="icon">
 
                 <span>
-                  <img src="/public/image/menu.png" alt="" style={{ width: "20px" }} />
+                  <img src="/Image/menu.png" alt="" style={{ width: "20px" }} />
                 </span>
 
                 <div className="icons">
@@ -126,12 +126,12 @@ function Groceries() {
 
 
               <ul className="slik">
-                <img style={{ width: "100px" }} src="/public/image/jumm.png" alt />
+                <img style={{ width: "100px" }} src="/Image/jumm.png" alt />
               </ul>
 
               <form className="searchBar">
                 <span className='long'>
-                  <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/public/image/search11.png' alt='' /></a>
+                  <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/Image/search11.png' alt='' /></a>
                   <input
                     placeholder="Search products, brands, and categories"
                     value={description}
@@ -148,7 +148,7 @@ function Groceries() {
 
                 <li style={{ display: "flex" }} className='links'>
                   <span className="material-symbols-outlined">
-                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/person_24dp.png" alt />
+                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/person_24dp.png" alt />
                   </span>
 
                   <div className="zop">
@@ -163,14 +163,14 @@ function Groceries() {
                   </div>
 
                   <span>
-                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/arrow_opsz24.png" alt />
+                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/arrow_opsz24.png" alt />
                   </span>
                 </li>
 
 
                 <li style={{ display: "flex" }} className='links'>
                   <span className="material-symbols-outlined">
-                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/help_24dp.png" alt />
+                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/help_24dp.png" alt />
                   </span>
 
                   <div className="zop">
@@ -188,7 +188,7 @@ function Groceries() {
                   </div>
 
                   <span>
-                    <img style={{ width: "16px", height: "16px" }} src="/public/image/arrow_opsz24.png" alt />
+                    <img style={{ width: "16px", height: "16px" }} src="/Image/arrow_opsz24.png" alt />
                   </span>
                 </li>
 
@@ -227,18 +227,18 @@ function Groceries() {
           </section>
           <section className="wind">
             <div className="storm">
-              <img src="/public/image/bb.png" alt width="100%" height="100%" />
+              <img src="/Image/bb.png" alt width="100%" height="100%" />
             </div>
             <div className="rain">
-              <img src="/public/image/br.png" alt width="100%" height="100%" />
+              <img src="/Image/br.png" alt width="100%" height="100%" />
             </div>
             <div className="snow">
-              <img src="/public/image/rr.png" alt width="100%" height="100%" />
+              <img src="/Image/rr.png" alt width="100%" height="100%" />
             </div>
           </section>
           <section className="del">
             <div className="kill">
-              <img src="/public/image/shok.jpg" alt width="98%" height="240px%" />
+              <img src="/Image/shok.jpg" alt width="98%" height="240px%" />
             </div>
           </section>
           <section className="flow">
@@ -252,10 +252,10 @@ function Groceries() {
             </div>
             <div className="wave">
               <ul className="waved">
-                <li><img src="/public/image/str1.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/str2.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/str3.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/str4.jpg" alt width="190px" /></li>
+                <li><img src="/Image/str1.jpg" alt width="190px" /></li>
+                <li><img src="/Image/str2.jpg" alt width="190px" /></li>
+                <li><img src="/Image/str3.jpg" alt width="190px" /></li>
+                <li><img src="/Image/str4.jpg" alt width="190px" /></li>
               </ul>
               <ul>
                 <li>Baileys Strawberries &amp; Cream..<br />GH445</li>
@@ -276,10 +276,10 @@ function Groceries() {
             </div>
             <div className="person">
               <ul className="min">
-                <li><img src="/public/image/nokia.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/tv.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/lapholder.jpg" alt width="190px" /></li>
-                <li><img src="/public/image/bags.jpg" alt width="190px" /></li>
+                <li><img src="/Image/nokia.jpg" alt width="190px" /></li>
+                <li><img src="/Image/tv.jpg" alt width="190px" /></li>
+                <li><img src="/Image/lapholder.jpg" alt width="190px" /></li>
+                <li><img src="/Image/bags.jpg" alt width="190px" /></li>
               </ul>
               <ul>
                 <li>Nokia 105 SIM Mobile <br />GH82</li>
@@ -292,12 +292,12 @@ function Groceries() {
           <section className="masted">
             <div className="texted">
               <ul className="place">
-                <li><img src="/public/image/gun1.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun2.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun3.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun4.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun5.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun6.png" alt width="120px" /></li>
+                <li><img src="/Image/gun1.png" alt width="120px" /></li>
+                <li><img src="/Image/gun2.png" alt width="120px" /></li>
+                <li><img src="/Image/gun3.png" alt width="120px" /></li>
+                <li><img src="/Image/gun4.png" alt width="120px" /></li>
+                <li><img src="/Image/gun5.png" alt width="120px" /></li>
+                <li><img src="/Image/gun6.png" alt width="120px" /></li>
               </ul>
               <ul>
                 <li>Kumasi Maketplace</li>
@@ -308,12 +308,12 @@ function Groceries() {
                 <li>Sell on jumia</li>
               </ul>
               <ul className="place">
-                <li><img src="/public/image/gun7.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun8.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun9.png" alt width="120px" /></li>
-                <li><img src="/public/image/guni1.png" alt width="120px" /></li>
-                <li><img src="/public/image/guni2.png" alt width="120px" /></li>
-                <li><img src="/public/image/guni3.png" alt width="120px" /></li>
+                <li><img src="/Image/gun7.png" alt width="120px" /></li>
+                <li><img src="/Image/gun8.png" alt width="120px" /></li>
+                <li><img src="/Image/gun9.png" alt width="120px" /></li>
+                <li><img src="/Image/guni1.png" alt width="120px" /></li>
+                <li><img src="/Image/guni2.png" alt width="120px" /></li>
+                <li><img src="/Image/guni3.png" alt width="120px" /></li>
               </ul>
               <ul>
                 <li>Television</li>
@@ -328,7 +328,7 @@ function Groceries() {
 
           <section className="pon">
             <div className="dove">
-              <h2>JUMIA<img src=" /public/image/jm.png" alt width="20px" /></h2>
+              <h2>JUMIA<img src=" /Image/jm.png" alt width="20px" /></h2>
             </div>
             <div className="bird">
               <div className="fly">
@@ -360,7 +360,7 @@ function Groceries() {
             </div>
             <div className="goose">
               <ul className="shell">
-                <li><img src="/public/image/jn.jpg" alt width="60px" /></li>
+                <li><img src="/Image/jn.jpg" alt width="60px" /></li>
                 <li><h5>DOWNLOAD JUMIA FREE <br />
                   APP
                 </h5> <h4>Get access to exclusive offers!</h4></li>

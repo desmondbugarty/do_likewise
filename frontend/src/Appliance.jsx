@@ -47,7 +47,7 @@ function Appliance() {
                             <div className="icon">
 
                 <span>
-                  <img src="/public/image/menu.png" alt="" style={{ width: "20px" }} />
+                  <img src="/Image/menu.png" alt="" style={{ width: "20px" }} />
                 </span>
 
                 <div className="icons">
@@ -123,12 +123,12 @@ function Appliance() {
 
 
               <ul className="slik">
-                <img style={{ width: "100px" }} src="/public/image/jumm.png" alt />
+                <img style={{ width: "100px" }} src="/Image/jumm.png" alt />
               </ul>
 
               <form className="searchBar">
                 <span className='long'>
-                  <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/public/image/search11.png' alt='' /></a>
+                  <a><img style={{ width: "16px", height: "16px", display: "flex" }} src='/Image/search11.png' alt='' /></a>
                   <input
                     placeholder="Search products, brands, and categories"
                     value={description}
@@ -145,7 +145,7 @@ function Appliance() {
 
                 <li style={{ display: "flex" }} className='links'>
                   <span className="material-symbols-outlined">
-                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/person_24dp.png" alt />
+                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/person_24dp.png" alt />
                   </span>
 
                   <div className="zop">
@@ -160,14 +160,14 @@ function Appliance() {
                   </div>
 
                   <span>
-                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/arrow_opsz24.png" alt />
+                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/arrow_opsz24.png" alt />
                   </span>
                 </li>
 
 
                 <li style={{ display: "flex" }} className='links'>
                   <span className="material-symbols-outlined">
-                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/public/image/help_24dp.png" alt />
+                    <img style={{ width: "16px", height: "16px", display: "flex" }} src="/Image/help_24dp.png" alt />
                   </span>
 
                   <div className="zop">
@@ -185,7 +185,7 @@ function Appliance() {
                   </div>
 
                   <span>
-                    <img style={{ width: "16px", height: "16px" }} src="/public/image/arrow_opsz24.png" alt />
+                    <img style={{ width: "16px", height: "16px" }} src="/Image/arrow_opsz24.png" alt />
                   </span>
                 </li>
 
@@ -221,7 +221,7 @@ function Appliance() {
           <section className="menu">
             <div className="press">
               <ul>
-                <li><img src="/public/image/tag.png" alt width="30px" />Flash Sales</li>
+                <li><img src="/Image/tag.png" alt width="30px" />Flash Sales</li>
                 <li>Time Left: 03h : 23m : 06s</li>
                 <li>
                   <h5>See All</h5>
@@ -230,10 +230,10 @@ function Appliance() {
             </div>
             <div className="person">
               <ul className="mini">
-                <li><img src="/public/image/nas2.jpg" alt width="160px" /></li>
-                <li><img src="/public/image/str3.jpg" alt width="160px" /></li>
-                <li><img src="/public/image/blend.jpg" alt width="160px" /></li>
-                <li><img src="/public/image/bags.jpg" alt width="160px" /></li>
+                <li><img src="/Image/nas2.jpg" alt width="160px" /></li>
+                <li><img src="/Image/str3.jpg" alt width="160px" /></li>
+                <li><img src="/Image/blend.jpg" alt width="160px" /></li>
+                <li><img src="/Image/bags.jpg" alt width="160px" /></li>
               </ul>
               <ul>
                 <li>Wireless Wifi 5G <br />GH82</li>
@@ -246,12 +246,12 @@ function Appliance() {
           <section className="open">
             <div className="view">
               <ul className="max">
-                <li><img src="/public/image/big.png" alt width="120px" /></li>
+                <li><img src="/Image/big.png" alt width="120px" /></li>
                 <li><img src="image/truck.png" alt width="120px" /></li>
-                <li><img src="/public/image/lady.png" alt width="120px" /></li>
-                <li><img src="/public/image/donkomi.png" alt width="120px" /></li>
-                <li><img src="/public/image/recomended.png" alt width="120px" /></li>
-                <li><img src="/public/image/JForce.png" alt width="120px" /></li>
+                <li><img src="/Image/lady.png" alt width="120px" /></li>
+                <li><img src="/Image/donkomi.png" alt width="120px" /></li>
+                <li><img src="/Image/recomended.png" alt width="120px" /></li>
+                <li><img src="/Image/JForce.png" alt width="120px" /></li>
               </ul>
               <ul>
                 <li>Half price store</li>
@@ -267,11 +267,11 @@ function Appliance() {
             <div className="small">
               <h4>Sponsored product</h4>
               <ul className="upon">
-                <li><img src="/public/image/gh2.jpg" alt width="150px" /></li>
-                <li><img src="/public/image/gh1.jpg" alt width="150px" /></li>
-                <li><img src="/public/image/gh4.jpg" alt width="150px" /></li>
-                <li><img src="/public/image/gh5.jpg" alt width="150px" /></li>
-                <li><img src="/public/image/gh3.jpg" alt width="150px" /></li>
+                <li><img src="/Image/gh2.jpg" alt width="150px" /></li>
+                <li><img src="/Image/gh1.jpg" alt width="150px" /></li>
+                <li><img src="/Image/gh4.jpg" alt width="150px" /></li>
+                <li><img src="/Image/gh5.jpg" alt width="150px" /></li>
+                <li><img src="/Image/gh3.jpg" alt width="150px" /></li>
               </ul>
               <ul>
                 <li>Trasilation Earbud</li>
@@ -286,10 +286,10 @@ function Appliance() {
             <div className="text">
               <h4>We saved this for you</h4>
               <ul className="texts">
-                <li><img src="/public/image/page1.jpg" alt width="160px" /></li>
-                <li><img src="/public/image/page2.jpg" alt width="160px" /></li>
-                <li><img src="/public/image/page3.jpg" alt width="160px" /></li>
-                <li><img src="/public/image/page4.jpg" alt width="160px" /></li>
+                <li><img src="/Image/page1.jpg" alt width="160px" /></li>
+                <li><img src="/Image/page2.jpg" alt width="160px" /></li>
+                <li><img src="/Image/page3.jpg" alt width="160px" /></li>
+                <li><img src="/Image/page4.jpg" alt width="160px" /></li>
               </ul>
               <ul className="type">
                 <li>Micro minimike</li>
@@ -302,12 +302,12 @@ function Appliance() {
           <section className="masted">
             <div className="texted">
               <ul className="place">
-                <li><img src="/public/image/gun1.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun2.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun3.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun4.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun5.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun6.png" alt width="120px" /></li>
+                <li><img src="/Image/gun1.png" alt width="120px" /></li>
+                <li><img src="/Image/gun2.png" alt width="120px" /></li>
+                <li><img src="/Image/gun3.png" alt width="120px" /></li>
+                <li><img src="/Image/gun4.png" alt width="120px" /></li>
+                <li><img src="/Image/gun5.png" alt width="120px" /></li>
+                <li><img src="/Image/gun6.png" alt width="120px" /></li>
               </ul>
               <ul>
                 <li>Kumasi Maketplace</li>
@@ -318,12 +318,12 @@ function Appliance() {
                 <li>Sell on jumia</li>
               </ul>
               <ul className="place">
-                <li><img src="/public/image/gun7.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun8.png" alt width="120px" /></li>
-                <li><img src="/public/image/gun9.png" alt width="120px" /></li>
-                <li><img src="/public/image/guni1.png" alt width="120px" /></li>
-                <li><img src="/public/image/guni2.png" alt width="120px" /></li>
-                <li><img src="/public/image/guni3.png" alt width="120px" /></li>
+                <li><img src="/Image/gun7.png" alt width="120px" /></li>
+                <li><img src="/Image/gun8.png" alt width="120px" /></li>
+                <li><img src="/Image/gun9.png" alt width="120px" /></li>
+                <li><img src="/Image/guni1.png" alt width="120px" /></li>
+                <li><img src="/Image/guni2.png" alt width="120px" /></li>
+                <li><img src="/Image/guni3.png" alt width="120px" /></li>
               </ul>
               <ul>
                 <li>Television</li>
@@ -348,11 +348,11 @@ function Appliance() {
             </div>
             <div className="cooked">
               <ul className="live">
-                <li><img src="/public/image/on1.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on2.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on3.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on4.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on5.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on1.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on2.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on3.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on4.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on5.jpg" alt width="140px" /></li>
               </ul>
               <ul className="liver">
                 <li>Roch washable</li>
@@ -362,10 +362,10 @@ function Appliance() {
                 <li>Smeco HD Tv</li>
               </ul>
               <ul className="live">
-                <li><img src="/public/image/on6.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on7.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on8.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on9.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on6.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on7.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on8.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on9.jpg" alt width="140px" /></li>
                 <li><img src="vimage/on10.jpg" alt width="140px" /></li>
               </ul>
               <ul className="liver">
@@ -376,11 +376,11 @@ function Appliance() {
                 <li>Potable Microwave k9</li>
               </ul>
               <ul className="live">
-                <li><img src="/public/image/gb3.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on11.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/on12.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/gb4.jpg" alt width="140px" /></li>
-                <li><img src="/public/image/gb2.jpg" alt width="140px" /></li>
+                <li><img src="/Image/gb3.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on11.jpg" alt width="140px" /></li>
+                <li><img src="/Image/on12.jpg" alt width="140px" /></li>
+                <li><img src="/Image/gb4.jpg" alt width="140px" /></li>
+                <li><img src="/Image/gb2.jpg" alt width="140px" /></li>
               </ul>
               <ul className="liver">
                 <li>USB Cable connecter</li>
@@ -394,7 +394,7 @@ function Appliance() {
 
           <section className="pon">
             <div className="dove">
-              <h2>JUMIA<img src=" /public/image/jm.png" alt width="20px" /></h2>
+              <h2>JUMIA<img src=" /Image/jm.png" alt width="20px" /></h2>
             </div>
             <div className="bird">
               <div className="fly">
@@ -426,7 +426,7 @@ function Appliance() {
             </div>
             <div className="goose">
               <ul className="shell">
-                <li><img src="/public/image/jn.jpg" alt width="60px" /></li>
+                <li><img src="/Image/jn.jpg" alt width="60px" /></li>
                 <li><h5>DOWNLOAD JUMIA FREE <br />
                   APP
                 </h5> <h4>Get access to exclusive offers!</h4></li>
